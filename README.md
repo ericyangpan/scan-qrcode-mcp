@@ -2,6 +2,10 @@
 
 MCP server that decodes QR codes from either a data URL (base64) or an HTTP(S) image URL and returns the decoded text.
 
+<a href="https://glama.ai/mcp/servers/@ericyangpan/scan-qrcode-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ericyangpan/scan-qrcode-mcp/badge" alt="Scan QRCode Server MCP server" />
+</a>
+
 ## Features
 
 - Two precise tools for decoding:
